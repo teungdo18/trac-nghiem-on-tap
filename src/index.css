@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Tailwind v4 để con trỏ mặc định trên nút bấm; trả lại con trỏ bàn tay như trước. */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}

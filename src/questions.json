@@ -1,0 +1,2754 @@
+[
+ {
+  "id": "TN01",
+  "type": "mcq",
+  "question": "Một công cụ huy động vốn trực tiếp của doanh nghiệp trên thị trường chứng khoán là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Phát hành tiền cơ sở"
+   },
+   {
+    "key": "B",
+    "text": "Phát hành cổ phiếu mới"
+   },
+   {
+    "key": "C",
+    "text": "Thu thuế xuất khẩu"
+   },
+   {
+    "key": "D",
+    "text": "Tăng dự trữ bắt buộc"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Phát hành cổ phiếu mới là cách doanh nghiệp huy động vốn trực tiếp từ nhà đầu tư. A, D là công cụ của ngân hàng trung ương; C là thu thuế, không phải huy động vốn.",
+  "uncertain": false
+ },
+ {
+  "id": "TN02",
+  "type": "mcq",
+  "question": "Đối tác Chuyển đổi Năng lượng Công bằng (JETP) nhằm mục tiêu:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tài trợ khai thác các mỏ than mới"
+   },
+   {
+    "key": "B",
+    "text": "Cung cấp tín dụng tiêu dùng cho hộ gia đình"
+   },
+   {
+    "key": "C",
+    "text": "Hỗ trợ tài chính cho chuyển đổi từ năng lượng hóa thạch sang năng lượng tái tạo một cách công bằng"
+   },
+   {
+    "key": "D",
+    "text": "Bảo hiểm tiền gửi cho các ngân hàng"
+   }
+  ],
+  "answer": "C",
+  "explanation": "JETP hỗ trợ tài chính cho chuyển đổi từ nhiên liệu hóa thạch sang năng lượng tái tạo một cách công bằng. A trái mục tiêu; B, D không liên quan.",
+  "uncertain": false
+ },
+ {
+  "id": "TN03",
+  "type": "mcq",
+  "question": "Biện pháp nào sau đây là biểu hiện của chính sách kiềm chế tài chính?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Áp đặt trần lãi suất đối với tiền gửi ngân hàng"
+   },
+   {
+    "key": "B",
+    "text": "Để thị trường tự quyết định lãi suất huy động và cho vay"
+   },
+   {
+    "key": "C",
+    "text": "Cho phép ngân hàng nước ngoài tự do gia nhập thị trường"
+   },
+   {
+    "key": "D",
+    "text": "Xóa bỏ các biện pháp kiểm soát dòng vốn"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Trần lãi suất tiền gửi là biểu hiện của kiềm chế tài chính. B, C, D là biện pháp tự do hóa.",
+  "uncertain": false
+ },
+ {
+  "id": "TN04",
+  "type": "mcq",
+  "question": "Vai trò chủ yếu của hành lang pháp lý do Chính phủ xây dựng đối với hệ thống tài chính là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Trực tiếp cho doanh nghiệp vay vốn"
+   },
+   {
+    "key": "B",
+    "text": "Ấn định giá cổ phiếu trên thị trường"
+   },
+   {
+    "key": "C",
+    "text": "Thay thế hoạt động của ngân hàng thương mại"
+   },
+   {
+    "key": "D",
+    "text": "Bảo vệ quyền lợi các bên, tạo sự minh bạch và ổn định cho hoạt động tài chính"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Hành lang pháp lý bảo vệ quyền lợi các bên, tạo minh bạch và ổn định. A, B, C là việc của ngân hàng/thị trường, không phải của khung pháp lý.",
+  "uncertain": false
+ },
+ {
+  "id": "TN05",
+  "type": "mcq",
+  "question": "Theo giáo trình, Ngân hàng Chính sách xã hội Việt Nam được xếp vào nhóm:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tài chính phi chính thức"
+   },
+   {
+    "key": "B",
+    "text": "Quỹ đầu tư mạo hiểm"
+   },
+   {
+    "key": "C",
+    "text": "Tín dụng chính sách thuộc tài chính bán chính thức"
+   },
+   {
+    "key": "D",
+    "text": "Tổ chức tài chính quốc tế"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Khi thi chọn C (tín dụng chính sách thuộc bán chính thức) vì đề ghi theo giáo trình. A, B, D loại được. Ghi chú: về pháp lý NHCSXH thường được xếp chính thức.",
+  "uncertain": true
+ },
+ {
+  "id": "TN06",
+  "type": "mcq",
+  "question": "Trần lãi suất tiền gửi thấp hơn mức cân bằng thị trường có thể dẫn tới kết quả nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tự động tăng cạnh tranh ngân hàng"
+   },
+   {
+    "key": "B",
+    "text": "Bảo đảm lãi suất thực luôn dương"
+   },
+   {
+    "key": "C",
+    "text": "Xóa bỏ thị trường tín dụng phi chính thức"
+   },
+   {
+    "key": "D",
+    "text": "Giảm động cơ gửi tiết kiệm qua kênh chính thức"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Trần lãi suất thấp hơn cân bằng thì lãi thực thấp, người dân ít gửi qua kênh chính thức. A, B, C ngược với hệ quả.",
+  "uncertain": false
+ },
+ {
+  "id": "TN07",
+  "type": "mcq",
+  "question": "Điểm khác biệt cơ bản giữa đầu tư gián tiếp nước ngoài (FPI) và FDI là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "FPI luôn có thời hạn dài hơn FDI"
+   },
+   {
+    "key": "B",
+    "text": "Nhà đầu tư FPI không nhằm mục đích kiểm soát, tham gia quản lý doanh nghiệp"
+   },
+   {
+    "key": "C",
+    "text": "FPI chỉ do chính phủ các nước thực hiện"
+   },
+   {
+    "key": "D",
+    "text": "FPI luôn mang theo công nghệ và kỹ năng quản lý"
+   }
+  ],
+  "answer": "B",
+  "explanation": "FPI mua cổ phiếu, trái phiếu, không nhằm kiểm soát hay tham gia quản lý. A sai, C sai, D là đặc điểm của FDI.",
+  "uncertain": false
+ },
+ {
+  "id": "TN08",
+  "type": "mcq",
+  "question": "Đặc điểm nào sau đây phổ biến ở các nước đang phát triển?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Thị trường vốn có tính thanh khoản rất cao"
+   },
+   {
+    "key": "B",
+    "text": "Khu vực phi chính thức lớn, thị trường tài chính chưa hoàn thiện"
+   },
+   {
+    "key": "C",
+    "text": "Tỷ trọng lao động trong nông nghiệp rất thấp"
+   },
+   {
+    "key": "D",
+    "text": "Tiết kiệm nội địa luôn vượt xa nhu cầu đầu tư"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Nước đang phát triển có khu vực phi chính thức lớn, thị trường tài chính chưa hoàn thiện. A, C, D đều ngược thực tế (thanh khoản thấp, nông nghiệp tỷ trọng cao, tiết kiệm thiếu).",
+  "uncertain": false
+ },
+ {
+  "id": "TN09",
+  "type": "mcq",
+  "question": "Nếu hộ thu nhập 10 triệu đồng chi 8 triệu và hộ thu nhập 40 triệu chi 20 triệu cho hàng chịu VAT cùng mức thuế, hộ nào chịu tỷ lệ thuế trên thu nhập cao hơn?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không thể so sánh dù cùng mức thuế"
+   },
+   {
+    "key": "B",
+    "text": "Hai hộ luôn bằng nhau"
+   },
+   {
+    "key": "C",
+    "text": "Hộ thu nhập 10 triệu đồng"
+   },
+   {
+    "key": "D",
+    "text": "Hộ thu nhập 40 triệu đồng"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Cùng mức thuế VAT trên chi tiêu: hộ 10 triệu chi 8/10 = 80% thu nhập; hộ 40 triệu chi 20/40 = 50% thu nhập, nên hộ 10 triệu chịu tỷ lệ thuế/thu nhập cao hơn (VAT lũy thoái).",
+  "uncertain": false
+ },
+ {
+  "id": "TN10",
+  "type": "mcq",
+  "question": "Khoản vay ODA có điều kiện ràng buộc liên quan đến mua sắm hàng hóa, dịch vụ cần thành tố ưu đãi tối thiểu bao nhiêu theo quy định Việt Nam?",
+  "options": [
+   {
+    "key": "A",
+    "text": "15%"
+   },
+   {
+    "key": "B",
+    "text": "35%"
+   },
+   {
+    "key": "C",
+    "text": "25%"
+   },
+   {
+    "key": "D",
+    "text": "10%"
+   }
+  ],
+  "answer": "B",
+  "explanation": "ODA có điều kiện ràng buộc mua sắm: thành tố ưu đãi tối thiểu 35% (không ràng buộc là 25%, xem TN68, DS29).",
+  "uncertain": false
+ },
+ {
+  "id": "TN11",
+  "type": "mcq",
+  "question": "Nguồn vốn nào phản ánh tiết kiệm của doanh nghiệp?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tiền viện trợ nhân đạo nước ngoài"
+   },
+   {
+    "key": "B",
+    "text": "Thu nhập tiền lương đã chi hết"
+   },
+   {
+    "key": "C",
+    "text": "Lợi nhuận giữ lại để tái đầu tư"
+   },
+   {
+    "key": "D",
+    "text": "Thuế VAT nộp hộ khách hàng"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Lợi nhuận giữ lại để tái đầu tư là tiết kiệm của doanh nghiệp. A là viện trợ, B là tiêu dùng, D không phải tiết kiệm.",
+  "uncertain": false
+ },
+ {
+  "id": "TN12",
+  "type": "mcq",
+  "question": "Hiện tượng “vốn mỏng” (thin capitalization) ở doanh nghiệp FDI là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Sử dụng tỷ lệ nợ vay nội bộ quá cao so với vốn chủ sở hữu để chuyển lợi nhuận ra nước ngoài dưới dạng lãi vay, giảm nghĩa vụ thuế"
+   },
+   {
+    "key": "B",
+    "text": "Doanh nghiệp có vốn điều lệ nhỏ do mới thành lập"
+   },
+   {
+    "key": "C",
+    "text": "Doanh nghiệp thiếu vốn lưu động tạm thời"
+   },
+   {
+    "key": "D",
+    "text": "Nhà đầu tư góp vốn bằng công nghệ thay vì tiền mặt"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Vốn mỏng: vay nội bộ quá cao so với vốn chủ sở hữu để chuyển lợi nhuận ra nước ngoài dưới dạng lãi vay, giảm thuế. B, C, D là các khái niệm khác.",
+  "uncertain": false
+ },
+ {
+  "id": "TN13",
+  "type": "mcq",
+  "question": "Thuật ngữ “hot money” dùng để chỉ:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Dòng vốn FDI dài hạn đầu tư vào công nghiệp chế biến, chế tạo"
+   },
+   {
+    "key": "B",
+    "text": "Khoản viện trợ không hoàn lại của chính phủ nước ngoài"
+   },
+   {
+    "key": "C",
+    "text": "Dòng vốn ngắn hạn mang tính đầu cơ, dễ đảo chiều"
+   },
+   {
+    "key": "D",
+    "text": "Tiền kiều hối gửi về vào các dịp lễ, Tết"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Hot money là vốn ngắn hạn, đầu cơ, dễ đảo chiều. A là FDI, B là viện trợ, D là kiều hối.",
+  "uncertain": false
+ },
+ {
+  "id": "TN14",
+  "type": "mcq",
+  "question": "“Đồng thuận Washington” (Washington Consensus) cuối thập niên 1980 chủ trương:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tự do hóa tài chính - thương mại và tư nhân hóa"
+   },
+   {
+    "key": "B",
+    "text": "Tăng cường kiểm soát dòng vốn quốc tế"
+   },
+   {
+    "key": "C",
+    "text": "Quốc hữu hóa hệ thống ngân hàng"
+   },
+   {
+    "key": "D",
+    "text": "Áp trần lãi suất để hạ chi phí vốn"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Đồng thuận Washington chủ trương tự do hóa tài chính - thương mại và tư nhân hóa. B, C, D là can thiệp, ngược chủ trương. Williamson không đưa mở hoàn toàn tài khoản vốn vào danh sách gốc, nhưng giáo trình VN vẫn thường tóm như đáp án A.",
+  "uncertain": false
+ },
+ {
+  "id": "TN15",
+  "type": "mcq",
+  "question": "Tiết kiệm quốc gia được hình thành từ các khu vực:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chỉ khu vực hộ gia đình"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ các ngân hàng thương mại"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ các nhà đầu tư nước ngoài"
+   },
+   {
+    "key": "D",
+    "text": "Hộ gia đình, doanh nghiệp và Chính phủ"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Tiết kiệm quốc gia gồm tiết kiệm của hộ gia đình, doanh nghiệp và Chính phủ.",
+  "uncertain": false
+ },
+ {
+  "id": "TN16",
+  "type": "mcq",
+  "question": "Tài chính bao trùm hướng tới mục tiêu nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mở rộng tiếp cận và sử dụng dịch vụ tài chính phù hợp với chi phí hợp lý"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ phục vụ các tập đoàn lớn"
+   },
+   {
+    "key": "C",
+    "text": "Thay toàn bộ ngân hàng bằng tiền mặt"
+   },
+   {
+    "key": "D",
+    "text": "Tăng rào cản mở tài khoản"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Tài chính bao trùm mở rộng tiếp cận và sử dụng dịch vụ tài chính phù hợp, chi phí hợp lý. B, C, D đi ngược mục tiêu.",
+  "uncertain": false
+ },
+ {
+  "id": "TN17",
+  "type": "mcq",
+  "question": "Thuế thu nhập cá nhân áp dụng biểu thuế lũy tiến chủ yếu góp phần vào mục tiêu:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khuyến khích nhập khẩu hàng tiêu dùng"
+   },
+   {
+    "key": "B",
+    "text": "Tăng giá các mặt hàng thiết yếu"
+   },
+   {
+    "key": "C",
+    "text": "Giảm bất bình đẳng thu nhập"
+   },
+   {
+    "key": "D",
+    "text": "Thay thế hoàn toàn các loại thuế gián thu"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Thuế TNCN lũy tiến góp phần tái phân phối, giảm bất bình đẳng thu nhập.",
+  "uncertain": false
+ },
+ {
+  "id": "TN18",
+  "type": "mcq",
+  "question": "Theo giáo trình, tổ chức nào sau đây thuộc khu vực tài chính bán chính thức?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ngân hàng thương mại cổ phần"
+   },
+   {
+    "key": "B",
+    "text": "Sở Giao dịch Chứng khoán"
+   },
+   {
+    "key": "C",
+    "text": "Hụi, họ trong cộng đồng dân cư"
+   },
+   {
+    "key": "D",
+    "text": "Quỹ tín dụng nhân dân"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Khi thi chọn D: A (NHTMCP) và B (Sở GDCK) là chính thức, C (hụi, họ) là phi chính thức, chỉ còn D hợp lý. Ghi chú: về pháp lý QTDND là chính thức; đề có thể theo nhánh giáo trình xếp bán chính thức.",
+  "uncertain": true
+ },
+ {
+  "id": "TN19",
+  "type": "mcq",
+  "question": "Theo IMF/OECD, một khoản đầu tư xuyên biên giới được xếp vào đầu tư trực tiếp nước ngoài (FDI) khi nhà đầu tư nắm giữ tối thiểu:",
+  "options": [
+   {
+    "key": "A",
+    "text": "5% quyền biểu quyết"
+   },
+   {
+    "key": "B",
+    "text": "10% quyền biểu quyết"
+   },
+   {
+    "key": "C",
+    "text": "25% quyền biểu quyết"
+   },
+   {
+    "key": "D",
+    "text": "51% quyền biểu quyết"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Ngưỡng FDI theo IMF/OECD là nắm từ 10% quyền biểu quyết. 5% quá thấp; 25%, 51% là mức kiểm soát cao hơn, không phải ngưỡng thống kê.",
+  "uncertain": false
+ },
+ {
+  "id": "TN20",
+  "type": "mcq",
+  "question": "Ưu điểm nổi bật của họ, hụi, biêu, phường đối với người khó tiếp cận ngân hàng là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Linh hoạt, dựa vào quan hệ cộng đồng và có thể đáp ứng nhu cầu vốn nhỏ"
+   },
+   {
+    "key": "B",
+    "text": "Không thể xảy ra tranh chấp"
+   },
+   {
+    "key": "C",
+    "text": "Luôn có bảo hiểm tiền gửi của Nhà nước"
+   },
+   {
+    "key": "D",
+    "text": "Lãi suất luôn thấp hơn ngân hàng"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Ưu điểm của họ hụi: linh hoạt, dựa quan hệ cộng đồng, đáp ứng vốn nhỏ. B, C, D sai (họ hụi có rủi ro vỡ hụi, không có bảo hiểm tiền gửi, lãi không luôn thấp).",
+  "uncertain": false
+ },
+ {
+  "id": "TN21",
+  "type": "mcq",
+  "question": "Trong tài chính kết hợp, một khoản bảo lãnh ưu đãi có thể thu hút nhà đầu tư tư nhân bằng cách nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giảm một phần rủi ro mà nhà đầu tư phải gánh chịu"
+   },
+   {
+    "key": "B",
+    "text": "Bảo đảm mọi dự án sinh lời tuyệt đối"
+   },
+   {
+    "key": "C",
+    "text": "Loại bỏ mọi nghĩa vụ báo cáo"
+   },
+   {
+    "key": "D",
+    "text": "Thay thế hoàn toàn vốn tư nhân"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Bảo lãnh ưu đãi giảm một phần rủi ro cho nhà đầu tư tư nhân. B, C, D không thể xảy ra.",
+  "uncertain": false
+ },
+ {
+  "id": "TN22",
+  "type": "mcq",
+  "question": "Dự án ODA có vốn cam kết 240 triệu USD, giải ngân 180 triệu USD. Tỷ lệ giải ngân là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "60%"
+   },
+   {
+    "key": "B",
+    "text": "75%"
+   },
+   {
+    "key": "C",
+    "text": "25%"
+   },
+   {
+    "key": "D",
+    "text": "133,3%"
+   }
+  ],
+  "answer": "B",
+  "explanation": "180/240 = 75%.",
+  "uncertain": false
+ },
+ {
+  "id": "TN23",
+  "type": "mcq",
+  "question": "Một dự án ODA được cam kết 200 triệu USD và đã giải ngân 150 triệu USD. Tỷ lệ giải ngân so với vốn cam kết là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "50%"
+   },
+   {
+    "key": "B",
+    "text": "66,7%"
+   },
+   {
+    "key": "C",
+    "text": "75%"
+   },
+   {
+    "key": "D",
+    "text": "133%"
+   }
+  ],
+  "answer": "C",
+  "explanation": "150/200 = 75%.",
+  "uncertain": false
+ },
+ {
+  "id": "TN24",
+  "type": "mcq",
+  "question": "Biện pháp nào giúp giảm nguy cơ greenwashing trong thị trường trái phiếu xanh?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chỉ dựa vào cam kết miệng của tổ chức phát hành"
+   },
+   {
+    "key": "B",
+    "text": "Không cần theo dõi sử dụng vốn"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ yêu cầu nhãn xanh trên tên trái phiếu"
+   },
+   {
+    "key": "D",
+    "text": "Tiêu chí xanh rõ ràng, thẩm định độc lập và báo cáo tác động"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Chống rửa xanh: tiêu chí xanh rõ, thẩm định độc lập, báo cáo tác động. A, B, C làm tăng nguy cơ.",
+  "uncertain": false
+ },
+ {
+  "id": "TN25",
+  "type": "mcq",
+  "question": "Chính sách chỉ định tín dụng là việc:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Nhà nước phân bổ vốn bằng biện pháp hành chính vào các lĩnh vực ưu tiên"
+   },
+   {
+    "key": "B",
+    "text": "Ngân hàng tự do cho vay theo nguyên tắc thị trường"
+   },
+   {
+    "key": "C",
+    "text": "Ngân hàng trung ương quy định tỷ lệ dự trữ bắt buộc"
+   },
+   {
+    "key": "D",
+    "text": "Nhà nước hạn chế dòng vốn chảy ra nước ngoài"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Chỉ định tín dụng là Nhà nước phân bổ vốn bằng biện pháp hành chính vào lĩnh vực ưu tiên. B là thị trường; C là dự trữ bắt buộc; D là kiểm soát vốn.",
+  "uncertain": false
+ },
+ {
+  "id": "TN26",
+  "type": "mcq",
+  "question": "Theo mô hình hai khoảng cách, nếu đầu tư cần 120 tỷ USD, tiết kiệm trong nước 90 tỷ USD, khoảng thiếu hụt tiết kiệm là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "25 tỷ USD"
+   },
+   {
+    "key": "B",
+    "text": "210 tỷ USD"
+   },
+   {
+    "key": "C",
+    "text": "90 tỷ USD"
+   },
+   {
+    "key": "D",
+    "text": "30 tỷ USD"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Khoảng thiếu hụt tiết kiệm = I - S = 120 - 90 = 30 tỷ USD.",
+  "uncertain": false
+ },
+ {
+  "id": "TN27",
+  "type": "mcq",
+  "question": "Một tập đoàn mở nhà máy ở nước ngoài sản xuất cùng loại hàng hóa để phục vụ thị trường sở tại. Đây là hình thức gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "ODA không hoàn lại"
+   },
+   {
+    "key": "B",
+    "text": "FPI"
+   },
+   {
+    "key": "C",
+    "text": "FDI theo chiều dọc"
+   },
+   {
+    "key": "D",
+    "text": "FDI theo chiều ngang"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Sản xuất cùng loại hàng hóa ở nước ngoài để phục vụ thị trường sở tại là FDI chiều ngang. Chiều dọc là chia các công đoạn của chuỗi sản xuất.",
+  "uncertain": false
+ },
+ {
+  "id": "TN28",
+  "type": "mcq",
+  "question": "Một nhà đầu tư nước ngoài mua 12% quyền biểu quyết của doanh nghiệp trong nước. Theo ngưỡng thống kê IMF/OECD, khoản đầu tư thuộc nhóm nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "FPI chỉ vì tỷ lệ dưới 51%"
+   },
+   {
+    "key": "B",
+    "text": "ODA"
+   },
+   {
+    "key": "C",
+    "text": "FDI"
+   },
+   {
+    "key": "D",
+    "text": "Kiều hối"
+   }
+  ],
+  "answer": "C",
+  "explanation": "12% >= 10% quyền biểu quyết nên là FDI. A sai vì ngưỡng không phải 51%.",
+  "uncertain": false
+ },
+ {
+  "id": "TN29",
+  "type": "mcq",
+  "question": "Một nền kinh tế có thu nhập 500 tỷ USD và tiêu dùng cuối cùng 400 tỷ USD. Giả sử không có chênh lệch giữa thu nhập quốc gia khả dụng và thu nhập đã cho, tỷ lệ tiết kiệm là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "10%"
+   },
+   {
+    "key": "B",
+    "text": "25%"
+   },
+   {
+    "key": "C",
+    "text": "20%"
+   },
+   {
+    "key": "D",
+    "text": "80%"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Tiết kiệm = 500 - 400 = 100; tỷ lệ = 100/500 = 20%.",
+  "uncertain": false
+ },
+ {
+  "id": "TN30",
+  "type": "mcq",
+  "question": "Thị trường tiền tệ là thị trường giao dịch các công cụ tài chính có thời hạn:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Dưới 1 năm"
+   },
+   {
+    "key": "B",
+    "text": "Từ 1 đến 5 năm"
+   },
+   {
+    "key": "C",
+    "text": "Trên 5 năm"
+   },
+   {
+    "key": "D",
+    "text": "Không xác định thời hạn"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Thị trường tiền tệ giao dịch công cụ ngắn hạn, dưới 1 năm. B, C thuộc thị trường vốn trung - dài hạn.",
+  "uncertain": false
+ },
+ {
+  "id": "TN31",
+  "type": "mcq",
+  "question": "Nghĩa vụ trả gốc và lãi nợ nước ngoài trong năm là 9 tỷ USD, kim ngạch xuất khẩu là 60 tỷ USD. Tỷ lệ phục vụ nợ/xuất khẩu bằng bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "60%"
+   },
+   {
+    "key": "B",
+    "text": "9%"
+   },
+   {
+    "key": "C",
+    "text": "15%"
+   },
+   {
+    "key": "D",
+    "text": "6,7%"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Tỷ lệ phục vụ nợ/xuất khẩu = 9/60 = 15%.",
+  "uncertain": false
+ },
+ {
+  "id": "TN32",
+  "type": "mcq",
+  "question": "“Tài chính kết hợp” (Blended Finance) là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Sử dụng vốn ưu đãi (như ODA) làm “vốn mồi” để thu hút vốn tư nhân vào dự án phát triển"
+   },
+   {
+    "key": "B",
+    "text": "Gộp các khoản thuế để đơn giản hóa thủ tục"
+   },
+   {
+    "key": "C",
+    "text": "Hợp nhất các ngân hàng yếu kém"
+   },
+   {
+    "key": "D",
+    "text": "Kết hợp chính sách tài khóa và tiền tệ để chống lạm phát"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Tài chính kết hợp dùng vốn ưu đãi (như ODA) làm vốn mồi thu hút vốn tư nhân. B, C, D là khái niệm khác.",
+  "uncertain": false
+ },
+ {
+  "id": "TN33",
+  "type": "mcq",
+  "question": "Năm 2023, quốc gia X có GNI 2.000 tỷ USD và chi 6 tỷ USD cho ODA. Tỷ lệ ODA/GNI của X và đánh giá so với mục tiêu của Liên Hợp Quốc là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "0,03% - chưa đạt mục tiêu 0,7%"
+   },
+   {
+    "key": "B",
+    "text": "0,3% - chưa đạt mục tiêu 0,7%"
+   },
+   {
+    "key": "C",
+    "text": "0,3% - đã vượt mục tiêu 0,7%"
+   },
+   {
+    "key": "D",
+    "text": "3% - đã vượt mục tiêu 0,7%"
+   }
+  ],
+  "answer": "B",
+  "explanation": "6/2000 = 0,3% < 0,7% nên chưa đạt mục tiêu.",
+  "uncertain": false
+ },
+ {
+  "id": "TN34",
+  "type": "mcq",
+  "question": "Mô hình “hai khoảng cách” (Two-Gap Model) của Chenery ****&**** Strout (1966) giải thích nhu cầu vay nước ngoài dựa trên:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Thiếu hụt lao động và đất đai"
+   },
+   {
+    "key": "B",
+    "text": "Chênh lệch giữa lạm phát và lãi suất"
+   },
+   {
+    "key": "C",
+    "text": "Khoảng cách giàu nghèo và chênh lệch thành thị - nông thôn"
+   },
+   {
+    "key": "D",
+    "text": "Thiếu hụt tiết kiệm so với đầu tư và thiếu hụt ngoại tệ (cán cân thanh toán)"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Hai khoảng cách: thiếu hụt tiết kiệm so với đầu tư và thiếu hụt ngoại tệ (thương mại).",
+  "uncertain": false
+ },
+ {
+  "id": "TN35",
+  "type": "mcq",
+  "question": "Trong mô hình OLI, bằng sáng chế và thương hiệu của tập đoàn đa quốc gia minh họa lợi thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Lợi thế nội bộ hóa (I)"
+   },
+   {
+    "key": "B",
+    "text": "Lợi thế vốn đối ứng"
+   },
+   {
+    "key": "C",
+    "text": "Lợi thế sở hữu (O)"
+   },
+   {
+    "key": "D",
+    "text": "Lợi thế địa điểm (L)"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Bằng sáng chế, thương hiệu là lợi thế sở hữu (O).",
+  "uncertain": false
+ },
+ {
+  "id": "TN36",
+  "type": "mcq",
+  "question": "Một doanh nghiệp mua bảo hiểm tài sản nhà xưởng. Giao dịch này thể hiện chức năng nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ấn định tỷ giá"
+   },
+   {
+    "key": "B",
+    "text": "Ban hành luật thuế"
+   },
+   {
+    "key": "C",
+    "text": "Cấp phép FDI"
+   },
+   {
+    "key": "D",
+    "text": "Quản lý và chia sẻ rủi ro"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Mua bảo hiểm thể hiện chức năng quản lý và chia sẻ rủi ro.",
+  "uncertain": false
+ },
+ {
+  "id": "TN37",
+  "type": "mcq",
+  "question": "Trong mô hình chiết trung OLI của Dunning, chữ “L” thể hiện:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Lợi thế địa điểm của quốc gia tiếp nhận đầu tư"
+   },
+   {
+    "key": "B",
+    "text": "Lợi thế về lao động giá rẻ của công ty mẹ"
+   },
+   {
+    "key": "C",
+    "text": "Lợi thế nội bộ hóa"
+   },
+   {
+    "key": "D",
+    "text": "Lợi thế về thanh khoản của thị trường vốn"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Chữ L (Location) là lợi thế địa điểm của nước tiếp nhận.",
+  "uncertain": false
+ },
+ {
+  "id": "TN38",
+  "type": "mcq",
+  "question": "Một dự án có suất sinh lời dự kiến cao nhưng không tiếp cận được vốn do thiếu thông tin đáng tin cậy. Trở ngại chính là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Dư thừa vốn đối ứng"
+   },
+   {
+    "key": "B",
+    "text": "Bất cân xứng thông tin"
+   },
+   {
+    "key": "C",
+    "text": "Thặng dư ngân sách"
+   },
+   {
+    "key": "D",
+    "text": "Tăng dự trữ ngoại hối"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Dự án tốt nhưng thiếu thông tin đáng tin cậy nên không có vốn: bất cân xứng thông tin.",
+  "uncertain": false
+ },
+ {
+  "id": "TN39",
+  "type": "mcq",
+  "question": "Trong tài chính dự án FDI, doanh nghiệp dự án (SPV) có vai trò:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Cơ quan nhà nước cấp phép đầu tư"
+   },
+   {
+    "key": "B",
+    "text": "Ngân hàng trung ương của nước tiếp nhận"
+   },
+   {
+    "key": "C",
+    "text": "Quỹ ODA của nhà tài trợ"
+   },
+   {
+    "key": "D",
+    "text": "Pháp nhân riêng triển khai dự án, tách biệt rủi ro dự án khỏi công ty mẹ"
+   }
+  ],
+  "answer": "D",
+  "explanation": "SPV là pháp nhân riêng thực hiện dự án, tách rủi ro dự án khỏi công ty mẹ.",
+  "uncertain": false
+ },
+ {
+  "id": "TN40",
+  "type": "mcq",
+  "question": "Việc Chính phủ phát hành trái phiếu chính phủ để tài trợ cho các dự án hạ tầng thể hiện vai trò nào của Chính phủ đối với hệ thống tài chính?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Xây dựng hành lang pháp lý"
+   },
+   {
+    "key": "B",
+    "text": "Can thiệp cứu trợ ngân hàng"
+   },
+   {
+    "key": "C",
+    "text": "Người đi vay và đầu tư"
+   },
+   {
+    "key": "D",
+    "text": "Cung cấp dịch vụ thanh toán"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Phát hành trái phiếu để tài trợ hạ tầng: Chính phủ là người đi vay và đầu tư.",
+  "uncertain": false
+ },
+ {
+  "id": "TN41",
+  "type": "mcq",
+  "question": "Chức năng nào sau đây KHÔNG thuộc các chức năng cơ bản của hệ thống tài chính (theo King ****&**** Levine, 1993; World Bank, 2001)?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Huy động vốn"
+   },
+   {
+    "key": "B",
+    "text": "Quản lý rủi ro"
+   },
+   {
+    "key": "C",
+    "text": "Cung cấp thông tin"
+   },
+   {
+    "key": "D",
+    "text": "Ban hành và thu các loại thuế"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Ban hành và thu thuế là chức năng của Nhà nước, không thuộc chức năng cơ bản của hệ thống tài chính. A, B, C đều là chức năng.",
+  "uncertain": false
+ },
+ {
+  "id": "TN42",
+  "type": "mcq",
+  "question": "Theo quy định của Việt Nam, yếu tố không hoàn lại tối thiểu của khoản vay ODA là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "10%"
+   },
+   {
+    "key": "B",
+    "text": "15%"
+   },
+   {
+    "key": "C",
+    "text": "25%"
+   },
+   {
+    "key": "D",
+    "text": "35%"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Tạm chọn 25% vì đó là mức tối thiểu chung; 35% chỉ đúng với khoản có ràng buộc (TN10, DS29). Nếu không hỏi được cô thì chọn C.",
+  "uncertain": true
+ },
+ {
+  "id": "TN43",
+  "type": "mcq",
+  "question": "Một dòng vốn ngắn hạn đột ngột rút khỏi nền kinh tế có thể tạo ra rủi ro nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giảm mọi nghĩa vụ nợ"
+   },
+   {
+    "key": "B",
+    "text": "Sức ép tỷ giá và thanh khoản ngoại tệ"
+   },
+   {
+    "key": "C",
+    "text": "Tăng vốn FDI thực hiện một cách chắc chắn"
+   },
+   {
+    "key": "D",
+    "text": "Ổn định tỷ giá trong mọi tình huống"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Vốn ngắn hạn rút đột ngột gây sức ép tỷ giá và thanh khoản ngoại tệ.",
+  "uncertain": false
+ },
+ {
+  "id": "TN44",
+  "type": "mcq",
+  "question": "Hệ thống thông tin tín dụng hỗ trợ ngân hàng chủ yếu bằng cách nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Bảo đảm mọi khách hàng được cấp tín dụng"
+   },
+   {
+    "key": "B",
+    "text": "Cung cấp thông tin về lịch sử và khả năng trả nợ của khách hàng"
+   },
+   {
+    "key": "C",
+    "text": "Xóa toàn bộ nợ quá hạn"
+   },
+   {
+    "key": "D",
+    "text": "Thay thế vốn tự có của ngân hàng"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Hệ thống thông tin tín dụng cung cấp lịch sử và khả năng trả nợ của khách hàng, giúp ngân hàng giảm bất cân xứng thông tin.",
+  "uncertain": false
+ },
+ {
+  "id": "TN45",
+  "type": "mcq",
+  "question": "Trình tự tự do hóa tài chính nào phù hợp hơn với một nước có hệ thống giám sát còn yếu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Bỏ yêu cầu vốn và báo cáo"
+   },
+   {
+    "key": "B",
+    "text": "Củng cố giám sát và quản trị rủi ro rồi mở cửa từng bước"
+   },
+   {
+    "key": "C",
+    "text": "Mở cửa toàn bộ ngay lập tức"
+   },
+   {
+    "key": "D",
+    "text": "Cấm hoàn toàn mọi giao dịch tài chính"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Giám sát yếu thì củng cố giám sát và quản trị rủi ro trước, rồi mở cửa từng bước.",
+  "uncertain": false
+ },
+ {
+  "id": "TN46",
+  "type": "mcq",
+  "question": "Theo khung phân tích bền vững nợ (DSA) trình bày trong giáo trình, tỷ lệ phục vụ nợ/xuất khẩu không nên vượt quá:",
+  "options": [
+   {
+    "key": "A",
+    "text": "5%"
+   },
+   {
+    "key": "B",
+    "text": "15%"
+   },
+   {
+    "key": "C",
+    "text": "30%"
+   },
+   {
+    "key": "D",
+    "text": "70%"
+   }
+  ],
+  "answer": "B",
+  "explanation": "5% không phải ngưỡng DSF; 30% là ngưỡng cũ của World Bank, không còn trong LIC-DSF 2017; 70% là ngưỡng PV nợ công/GDP của nhóm năng lực mạnh. Nếu giáo trình dùng bảng cũ thì có thể ra C (30%).",
+  "uncertain": false
+ },
+ {
+  "id": "TN47",
+  "type": "mcq",
+  "question": "Về dài hạn, việc hạn chế ngân hàng nước ngoài gia nhập thị trường trong nước thường dẫn đến:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giảm cạnh tranh, trì trệ đổi mới công nghệ trong ngành ngân hàng"
+   },
+   {
+    "key": "B",
+    "text": "Lãi suất cho vay giảm mạnh"
+   },
+   {
+    "key": "C",
+    "text": "Dịch vụ ngân hàng đa dạng hơn"
+   },
+   {
+    "key": "D",
+    "text": "Thu hút thêm vốn FDI vào lĩnh vực ngân hàng"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Hạn chế ngân hàng nước ngoài lâu dài làm giảm cạnh tranh, trì trệ đổi mới.",
+  "uncertain": false
+ },
+ {
+  "id": "TN48",
+  "type": "mcq",
+  "question": "Hội nghị Nhóm Tư vấn các nhà tài trợ (CG) cho Việt Nam - mở đầu giai đoạn nối lại quan hệ ODA quy mô lớn - được tổ chức lần đầu năm:",
+  "options": [
+   {
+    "key": "A",
+    "text": "1986"
+   },
+   {
+    "key": "B",
+    "text": "1993"
+   },
+   {
+    "key": "C",
+    "text": "2007"
+   },
+   {
+    "key": "D",
+    "text": "2015"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Hội nghị CG đầu tiên cho Việt Nam họp năm 1993 (Paris, 9-10/11/1993).",
+  "uncertain": false
+ },
+ {
+  "id": "TN49",
+  "type": "mcq",
+  "question": "Nếu lãi suất tiền gửi danh nghĩa là 5%/năm và lạm phát là 8%/năm, lãi suất thực xấp xỉ bằng bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "−3%"
+   },
+   {
+    "key": "B",
+    "text": "3%"
+   },
+   {
+    "key": "C",
+    "text": "13%"
+   },
+   {
+    "key": "D",
+    "text": "5%"
+   }
+  ],
+  "answer": "A",
+  "explanation": "5% - 8% = -3%.",
+  "uncertain": false
+ },
+ {
+  "id": "TN50",
+  "type": "mcq",
+  "question": "Tại sao thiếu tiết kiệm nội địa có thể cản trở tăng trưởng ở nước đang phát triển?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Nguồn lực tài trợ đầu tư sản xuất bị hạn chế"
+   },
+   {
+    "key": "B",
+    "text": "Năng suất lao động tự động tăng"
+   },
+   {
+    "key": "C",
+    "text": "Mọi doanh nghiệp đều tăng lợi nhuận"
+   },
+   {
+    "key": "D",
+    "text": "Cầu ngoại tệ tự động biến mất"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Thiếu tiết kiệm nội địa thì thiếu nguồn tài trợ đầu tư sản xuất.",
+  "uncertain": false
+ },
+ {
+  "id": "TN51",
+  "type": "mcq",
+  "question": "Lợi ích chủ yếu của tự do hóa tài chính là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Loại bỏ hoàn toàn rủi ro khủng hoảng tài chính"
+   },
+   {
+    "key": "B",
+    "text": "Nâng cao hiệu quả phân bổ vốn và mở rộng khả năng huy động vốn"
+   },
+   {
+    "key": "C",
+    "text": "Giảm mức độ cạnh tranh giữa các ngân hàng"
+   },
+   {
+    "key": "D",
+    "text": "Tăng cường chỉ định tín dụng của Nhà nước"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Lợi ích chủ yếu: phân bổ vốn hiệu quả hơn và huy động vốn nhiều hơn. A sai (không loại bỏ rủi ro), C, D ngược.",
+  "uncertain": false
+ },
+ {
+  "id": "TN52",
+  "type": "mcq",
+  "question": "Loại thuế nào sau đây thường được coi là mang tính lũy thoái (gánh nặng thuế so với thu nhập giảm dần khi thu nhập tăng)?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Thuế thu nhập cá nhân theo biểu lũy tiến từng phần"
+   },
+   {
+    "key": "B",
+    "text": "Thuế giá trị gia tăng (VAT)"
+   },
+   {
+    "key": "C",
+    "text": "Thuế thu nhập doanh nghiệp"
+   },
+   {
+    "key": "D",
+    "text": "Thuế đối với nhà ở có giá trị cao"
+   }
+  ],
+  "answer": "B",
+  "explanation": "VAT mang tính lũy thoái (hộ thu nhập thấp chịu tỷ lệ thuế/thu nhập cao hơn).",
+  "uncertain": false
+ },
+ {
+  "id": "TN53",
+  "type": "mcq",
+  "question": "Việc dỡ bỏ hạn chế gia nhập ngành ngân hàng có thể tạo lợi ích nào nếu được giám sát phù hợp?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Xóa bỏ nhu cầu quản trị rủi ro"
+   },
+   {
+    "key": "B",
+    "text": "Tăng cạnh tranh và thúc đẩy đổi mới dịch vụ"
+   },
+   {
+    "key": "C",
+    "text": "Làm biến mất mọi chi phí tín dụng"
+   },
+   {
+    "key": "D",
+    "text": "Bảo đảm không ngân hàng nào phá sản"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Gỡ hạn chế gia nhập (có giám sát) tăng cạnh tranh, thúc đẩy đổi mới.",
+  "uncertain": false
+ },
+ {
+  "id": "TN54",
+  "type": "mcq",
+  "question": "Theo McKinnon ****&**** Shaw (1973), hệ quả dài hạn chủ yếu của kiềm chế tài chính là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Lãi suất thực tăng mạnh, khuyến khích tiết kiệm"
+   },
+   {
+    "key": "B",
+    "text": "Tăng cạnh tranh giữa các ngân hàng"
+   },
+   {
+    "key": "C",
+    "text": "Thu hẹp khu vực tài chính phi chính thức"
+   },
+   {
+    "key": "D",
+    "text": "Giảm tiết kiệm, phân bổ vốn méo mó và “tài chính nông cạn”"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Hệ quả dài hạn: giảm tiết kiệm, phân bổ vốn méo mó, \"tài chính nông cạn\". A, B, C là hệ quả của tự do hóa.",
+  "uncertain": false
+ },
+ {
+  "id": "TN55",
+  "type": "mcq",
+  "question": "Dự án có tổng vốn 150 triệu USD, trong đó vốn đối ứng chiếm 20%. Vốn đối ứng bằng bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "30 triệu USD"
+   },
+   {
+    "key": "B",
+    "text": "120 triệu USD"
+   },
+   {
+    "key": "C",
+    "text": "75 triệu USD"
+   },
+   {
+    "key": "D",
+    "text": "20 triệu USD"
+   }
+  ],
+  "answer": "A",
+  "explanation": "20% x 150 = 30 triệu USD.",
+  "uncertain": false
+ },
+ {
+  "id": "TN56",
+  "type": "mcq",
+  "question": "Theo Goldsmith (1970), mức độ phát triển của hệ thống tài chính gắn chặt với:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Quy mô dân số của quốc gia"
+   },
+   {
+    "key": "B",
+    "text": "Diện tích lãnh thổ"
+   },
+   {
+    "key": "C",
+    "text": "Khả năng tích lũy (huy động) vốn của nền kinh tế"
+   },
+   {
+    "key": "D",
+    "text": "Số lượng doanh nghiệp nhà nước"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Mức phát triển hệ thống tài chính gắn với khả năng tích lũy/huy động vốn. A, B, D không phải luận điểm của Goldsmith.",
+  "uncertain": false
+ },
+ {
+  "id": "TN57",
+  "type": "mcq",
+  "question": "Hình thức nào sau đây thuộc tài chính phi chính thức ở Việt Nam?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ngân hàng Chính sách xã hội"
+   },
+   {
+    "key": "B",
+    "text": "Công ty chứng khoán"
+   },
+   {
+    "key": "C",
+    "text": "Quỹ đầu tư được cấp phép"
+   },
+   {
+    "key": "D",
+    "text": "Họ, hụi, biêu, phường"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Họ, hụi, biêu, phường là tài chính phi chính thức. Công ty chứng khoán và quỹ được cấp phép là chính thức. NHCSXH về pháp lý là chính thức, một số giáo trình xếp bán chính thức (xem TN05, hoi-co.md).",
+  "uncertain": false
+ },
+ {
+  "id": "TN58",
+  "type": "mcq",
+  "question": "Chức năng “cung cấp thông tin” của hệ thống tài chính chủ yếu giúp:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tăng nguồn thu thuế cho ngân sách nhà nước"
+   },
+   {
+    "key": "B",
+    "text": "Ấn định tỷ giá hối đoái"
+   },
+   {
+    "key": "C",
+    "text": "Giảm bất cân xứng thông tin giữa người cho vay và người đi vay"
+   },
+   {
+    "key": "D",
+    "text": "Thay thế vai trò của ngân hàng trung ương"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Chức năng cung cấp thông tin giúp giảm bất cân xứng giữa người cho vay và người đi vay.",
+  "uncertain": false
+ },
+ {
+  "id": "TN59",
+  "type": "mcq",
+  "question": "Tài chính phát triển góp phần thúc đẩy tăng trưởng bền vững thông qua cơ chế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Bảo đảm mọi khoản đầu tư đều sinh lời"
+   },
+   {
+    "key": "B",
+    "text": "Chuyển nguồn lực nhàn rỗi tới các hoạt động đầu tư có hiệu quả"
+   },
+   {
+    "key": "C",
+    "text": "Loại bỏ mọi bất bình đẳng ngay lập tức"
+   },
+   {
+    "key": "D",
+    "text": "Thay thế toàn bộ chính sách phát triển công nghiệp"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Tài chính phát triển chuyển nguồn lực nhàn rỗi tới đầu tư hiệu quả. A, C, D quá tuyệt đối hoặc sai.",
+  "uncertain": false
+ },
+ {
+  "id": "TN60",
+  "type": "mcq",
+  "question": "Hoạt động nào minh họa chức năng huy động và phân bổ vốn của ngân hàng thương mại?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Nhận tiền gửi tiết kiệm và cho doanh nghiệp vay đầu tư"
+   },
+   {
+    "key": "B",
+    "text": "Ban hành luật ngân sách"
+   },
+   {
+    "key": "C",
+    "text": "Cấp giấy phép thành lập doanh nghiệp"
+   },
+   {
+    "key": "D",
+    "text": "Thu thuế thu nhập cá nhân"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Nhận tiền gửi tiết kiệm rồi cho doanh nghiệp vay là huy động và phân bổ vốn. B, C, D là việc của Nhà nước.",
+  "uncertain": false
+ },
+ {
+  "id": "TN61",
+  "type": "mcq",
+  "question": "Một dự án có tổng vốn 100 triệu USD, trong đó vốn vay ODA là 85 triệu USD, phần còn lại do ngân sách trong nước bố trí. Vốn đối ứng của dự án là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "15 triệu USD"
+   },
+   {
+    "key": "B",
+    "text": "85 triệu USD"
+   },
+   {
+    "key": "C",
+    "text": "100 triệu USD"
+   },
+   {
+    "key": "D",
+    "text": "185 triệu USD"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Vốn đối ứng = 100 - 85 = 15 triệu USD.",
+  "uncertain": false
+ },
+ {
+  "id": "TN62",
+  "type": "mcq",
+  "question": "Tại sao cần minh bạch hóa quá trình cổ phần hóa doanh nghiệp nhà nước?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Bảo đảm Nhà nước luôn sở hữu 100% vốn"
+   },
+   {
+    "key": "B",
+    "text": "Loại bỏ nhu cầu định giá doanh nghiệp"
+   },
+   {
+    "key": "C",
+    "text": "Hạn chế thất thoát tài sản công và nâng cao trách nhiệm quản trị"
+   },
+   {
+    "key": "D",
+    "text": "Ngăn mọi nhà đầu tư tư nhân tham gia"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Minh bạch để hạn chế thất thoát tài sản công và nâng trách nhiệm quản trị.",
+  "uncertain": false
+ },
+ {
+  "id": "TN63",
+  "type": "mcq",
+  "question": "Kiều hối có thể hỗ trợ phát triển dài hạn thông qua kênh nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tài trợ giáo dục, y tế, tiết kiệm và đầu tư hộ gia đình"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ thông qua mua trái phiếu Chính phủ"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ thông qua nhập khẩu hàng xa xỉ"
+   },
+   {
+    "key": "D",
+    "text": "Chỉ thông qua viện trợ của nước tài trợ"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Kiều hối hỗ trợ giáo dục, y tế, tiết kiệm, đầu tư hộ gia đình. B, C, D dùng từ \"chỉ\" nên sai.",
+  "uncertain": false
+ },
+ {
+  "id": "TN64",
+  "type": "mcq",
+  "question": "Quỹ Khí hậu Xanh (Green Climate Fund - GCF) là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Quỹ đầu tư tư nhân của Việt Nam về năng lượng"
+   },
+   {
+    "key": "B",
+    "text": "Quỹ của IMF hỗ trợ cán cân thanh toán"
+   },
+   {
+    "key": "C",
+    "text": "Quỹ quốc tế lớn nhất hỗ trợ các nước đang phát triển ứng phó với biến đổi khí hậu"
+   },
+   {
+    "key": "D",
+    "text": "Quỹ bảo hiểm tiền gửi của các ngân hàng xanh"
+   }
+  ],
+  "answer": "C",
+  "explanation": "GCF là quỹ quốc tế lớn nhất hỗ trợ nước đang phát triển ứng phó biến đổi khí hậu.",
+  "uncertain": false
+ },
+ {
+  "id": "TN65",
+  "type": "mcq",
+  "question": "Khi tỷ lệ dự trữ bắt buộc tăng, trong điều kiện các yếu tố khác không đổi, khả năng cho vay của ngân hàng có xu hướng thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không bao giờ thay đổi"
+   },
+   {
+    "key": "B",
+    "text": "Tăng đúng bằng tỷ lệ lạm phát"
+   },
+   {
+    "key": "C",
+    "text": "Giảm"
+   },
+   {
+    "key": "D",
+    "text": "Tăng không giới hạn"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Dự trữ bắt buộc tăng thì khả năng cho vay giảm.",
+  "uncertain": false
+ },
+ {
+  "id": "TN66",
+  "type": "mcq",
+  "question": "Khi một ngân hàng gặp khó khăn thanh khoản tạm thời, vai trò người cho vay cuối cùng thường thuộc về chủ thể nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Doanh nghiệp bảo hiểm nhân thọ"
+   },
+   {
+    "key": "B",
+    "text": "Ngân hàng trung ương"
+   },
+   {
+    "key": "C",
+    "text": "Sở giao dịch chứng khoán"
+   },
+   {
+    "key": "D",
+    "text": "Công ty kiểm toán"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Ngân hàng trung ương là người cho vay cuối cùng.",
+  "uncertain": false
+ },
+ {
+  "id": "TN67",
+  "type": "mcq",
+  "question": "Một nước có nợ nước ngoài 90 tỷ USD và GDP 300 tỷ USD. Tỷ lệ nợ nước ngoài/GDP là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "3%"
+   },
+   {
+    "key": "B",
+    "text": "33,3%"
+   },
+   {
+    "key": "C",
+    "text": "30%"
+   },
+   {
+    "key": "D",
+    "text": "90%"
+   }
+  ],
+  "answer": "C",
+  "explanation": "90/300 = 30%.",
+  "uncertain": false
+ },
+ {
+  "id": "TN68",
+  "type": "mcq",
+  "question": "Theo quy định Việt Nam, khoản vay ODA không có điều kiện ràng buộc cần thành tố ưu đãi tối thiểu bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "35%"
+   },
+   {
+    "key": "B",
+    "text": "10%"
+   },
+   {
+    "key": "C",
+    "text": "15%"
+   },
+   {
+    "key": "D",
+    "text": "25%"
+   }
+  ],
+  "answer": "D",
+  "explanation": "ODA không ràng buộc: thành tố ưu đãi tối thiểu 25% (có ràng buộc là 35%, xem TN10, DS29).",
+  "uncertain": false
+ },
+ {
+  "id": "TN69",
+  "type": "mcq",
+  "question": "Giải pháp nào giúp tăng lan tỏa công nghệ từ FDI sang doanh nghiệp nội địa?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Nâng cao kỹ năng lao động, năng lực R&D và liên kết nhà cung ứng"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ tăng ưu đãi thuế không điều kiện"
+   },
+   {
+    "key": "C",
+    "text": "Hạn chế đào tạo nhân lực kỹ thuật"
+   },
+   {
+    "key": "D",
+    "text": "Ngăn doanh nghiệp nội địa hợp tác với FDI"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Lan tỏa công nghệ cần kỹ năng lao động, năng lực R&D và liên kết nhà cung ứng. B, C, D cản trở lan tỏa.",
+  "uncertain": false
+ },
+ {
+  "id": "TN70",
+  "type": "mcq",
+  "question": "Theo ICMA, việc công bố định kỳ phân bổ vốn và tác động môi trường của trái phiếu xanh thuộc trụ cột nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Báo cáo (Reporting)"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ định tín dụng"
+   },
+   {
+    "key": "C",
+    "text": "Lợi thế địa điểm"
+   },
+   {
+    "key": "D",
+    "text": "Kiểm soát vốn"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Công bố định kỳ phân bổ vốn và tác động môi trường thuộc trụ cột Báo cáo (Reporting).",
+  "uncertain": false
+ },
+ {
+  "id": "TN71",
+  "type": "mcq",
+  "question": "Ngân hàng cấp khoản vay để doanh nghiệp đầu tư dây chuyền tiết kiệm năng lượng. Đây là công cụ nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "ODA ràng buộc mặc nhiên"
+   },
+   {
+    "key": "B",
+    "text": "Tín dụng tiêu dùng không mục đích"
+   },
+   {
+    "key": "C",
+    "text": "Kiều hối"
+   },
+   {
+    "key": "D",
+    "text": "Tín dụng xanh"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Khoản vay cho dự án tiết kiệm năng lượng là tín dụng xanh.",
+  "uncertain": false
+ },
+ {
+  "id": "TN72",
+  "type": "mcq",
+  "question": "Tập đoàn tự sản xuất ở công ty con thay vì cấp phép công nghệ cho đối tác độc lập để bảo vệ bí quyết. Đây là lợi thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Lợi thế sở hữu (O)"
+   },
+   {
+    "key": "B",
+    "text": "Lợi thế viện trợ"
+   },
+   {
+    "key": "C",
+    "text": "Lợi thế nội bộ hóa (I)"
+   },
+   {
+    "key": "D",
+    "text": "Lợi thế địa điểm (L)"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Tự sản xuất ở công ty con thay vì cấp phép để bảo vệ bí quyết là lợi thế nội bộ hóa (I).",
+  "uncertain": false
+ },
+ {
+  "id": "TN73",
+  "type": "mcq",
+  "question": "Tỷ lệ dự trữ bắt buộc cao được coi là một công cụ kiềm chế tài chính vì:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Làm tăng lãi suất tiền gửi cho người gửi tiền"
+   },
+   {
+    "key": "B",
+    "text": "Thu hút thêm ngân hàng nước ngoài gia nhập thị trường"
+   },
+   {
+    "key": "C",
+    "text": "Xóa bỏ hoàn toàn chính sách chỉ định tín dụng"
+   },
+   {
+    "key": "D",
+    "text": "Làm giảm lượng vốn ngân hàng có thể cho vay và tăng chi phí trung gian"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Dự trữ bắt buộc cao làm giảm vốn cho vay và tăng chi phí trung gian nên là công cụ kiềm chế tài chính.",
+  "uncertain": false
+ },
+ {
+  "id": "TN74",
+  "type": "mcq",
+  "question": "Kiều hối được coi là “nguồn vốn chống chu kỳ” chủ yếu vì:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Do chính phủ nước ngoài cam kết cung cấp theo hiệp định"
+   },
+   {
+    "key": "B",
+    "text": "Luôn gắn với các điều kiện chính trị chặt chẽ"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ được sử dụng để đầu tư vào kết cấu hạ tầng"
+   },
+   {
+    "key": "D",
+    "text": "Được gửi trực tiếp đến hộ gia đình và có khả năng duy trì cả khi kinh tế gặp khó khăn"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Kiều hối gửi trực tiếp tới hộ gia đình và duy trì cả khi kinh tế khó khăn nên mang tính chống chu kỳ.",
+  "uncertain": false
+ },
+ {
+  "id": "TN75",
+  "type": "mcq",
+  "question": "Một quốc gia có GNI 800 tỷ USD. Để đạt mục tiêu ODA/GNI 0,7%, mức ODA cần đạt là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "5,6 tỷ USD"
+   },
+   {
+    "key": "B",
+    "text": "0,56 tỷ USD"
+   },
+   {
+    "key": "C",
+    "text": "56 tỷ USD"
+   },
+   {
+    "key": "D",
+    "text": "11,4 tỷ USD"
+   }
+  ],
+  "answer": "A",
+  "explanation": "800 x 0,7% = 5,6 tỷ USD.",
+  "uncertain": false
+ },
+ {
+  "id": "TN76",
+  "type": "mcq",
+  "question": "Biện pháp nào giúp tăng huy động tiết kiệm chính thức ở nông thôn?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đóng các điểm giao dịch vùng xa"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ cung cấp sản phẩm cho doanh nghiệp lớn"
+   },
+   {
+    "key": "C",
+    "text": "Phát triển tài khoản chi phí thấp và dịch vụ tài chính phù hợp"
+   },
+   {
+    "key": "D",
+    "text": "Yêu cầu mọi khoản gửi có số dư rất lớn"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Tăng tiết kiệm chính thức ở nông thôn cần tài khoản chi phí thấp và dịch vụ phù hợp.",
+  "uncertain": false
+ },
+ {
+  "id": "TN77",
+  "type": "mcq",
+  "question": "Công cụ nào thường được giao dịch trên thị trường vốn?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tín phiếu kho bạc kỳ hạn 3 tháng"
+   },
+   {
+    "key": "B",
+    "text": "Trái phiếu doanh nghiệp kỳ hạn 5 năm"
+   },
+   {
+    "key": "C",
+    "text": "Khoản vay liên ngân hàng qua đêm"
+   },
+   {
+    "key": "D",
+    "text": "Tiền gửi không kỳ hạn"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Trái phiếu doanh nghiệp 5 năm là công cụ thị trường vốn (từ 1 năm trở lên). A, C, D là ngắn hạn, dưới 1 năm (thị trường tiền tệ).",
+  "uncertain": false
+ },
+ {
+  "id": "TN78",
+  "type": "mcq",
+  "question": "Một quốc gia muốn hạn chế rủi ro đảo chiều FPI mà vẫn duy trì tiếp cận vốn quốc tế. Biện pháp phù hợp hơn là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chỉ dựa vào dòng vốn đầu cơ ngắn hạn"
+   },
+   {
+    "key": "B",
+    "text": "Cam kết lợi nhuận cho mọi nhà đầu tư"
+   },
+   {
+    "key": "C",
+    "text": "Giám sát dòng vốn, dự trữ thanh khoản và áp dụng công cụ quản lý rủi ro phù hợp"
+   },
+   {
+    "key": "D",
+    "text": "Bỏ mọi giám sát giao dịch"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Giám sát dòng vốn, dự trữ thanh khoản và công cụ quản lý rủi ro.",
+  "uncertain": false
+ },
+ {
+  "id": "TN79",
+  "type": "mcq",
+  "question": "Doanh nghiệp chọn đặt nhà máy tại Việt Nam vì vị trí logistics và khả năng tiếp cận thị trường. Đây chủ yếu là lợi thế nào trong OLI?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Lợi thế sở hữu (O)"
+   },
+   {
+    "key": "B",
+    "text": "Lợi thế nội bộ hóa (I)"
+   },
+   {
+    "key": "C",
+    "text": "Lợi thế thanh khoản"
+   },
+   {
+    "key": "D",
+    "text": "Lợi thế địa điểm (L)"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Vị trí logistics và tiếp cận thị trường là lợi thế địa điểm (L).",
+  "uncertain": false
+ },
+ {
+  "id": "TN80",
+  "type": "mcq",
+  "question": "Một nước vay bằng USD nhưng thu ngân sách chủ yếu bằng nội tệ. Khi nội tệ mất giá so với USD, điều gì có thể xảy ra?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không có rủi ro tỷ giá"
+   },
+   {
+    "key": "B",
+    "text": "Nợ ngoại tệ tự động được xóa"
+   },
+   {
+    "key": "C",
+    "text": "Chi phí trả nợ nội tệ chắc chắn giảm"
+   },
+   {
+    "key": "D",
+    "text": "Gánh nặng trả nợ quy đổi sang nội tệ tăng"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Nội tệ mất giá thì gánh nặng trả nợ ngoại tệ quy ra nội tệ tăng.",
+  "uncertain": false
+ },
+ {
+  "id": "TN81",
+  "type": "mcq",
+  "question": "Mục tiêu chủ yếu của cổ phần hóa doanh nghiệp nhà nước là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tăng tỷ lệ sở hữu nhà nước trong doanh nghiệp"
+   },
+   {
+    "key": "B",
+    "text": "Nâng cao hiệu quả hoạt động, huy động vốn xã hội và minh bạch quản trị"
+   },
+   {
+    "key": "C",
+    "text": "Thu hẹp quy mô thị trường chứng khoán"
+   },
+   {
+    "key": "D",
+    "text": "Mở rộng chính sách chỉ định tín dụng"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Cổ phần hóa nhằm nâng hiệu quả, huy động vốn xã hội, minh bạch quản trị.",
+  "uncertain": false
+ },
+ {
+  "id": "TN82",
+  "type": "mcq",
+  "question": "Để chuyển đổi năng lượng công bằng, chính sách nào cần đi cùng việc giảm sử dụng nhiên liệu hóa thạch?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ngừng mọi đầu tư lưới điện"
+   },
+   {
+    "key": "B",
+    "text": "Bỏ qua người lao động bị mất việc"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ tài trợ khai thác than mới"
+   },
+   {
+    "key": "D",
+    "text": "Đào tạo lại lao động và hỗ trợ cộng đồng chịu tác động"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Chuyển đổi công bằng cần đào tạo lại lao động và hỗ trợ cộng đồng chịu tác động.",
+  "uncertain": false
+ },
+ {
+  "id": "TN83",
+  "type": "mcq",
+  "question": "Biện pháp nào có thể trực tiếp phá vỡ vòng luẩn quẩn nghèo đói theo hướng tăng năng suất?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giảm tiết kiệm mà không bổ sung nguồn vốn"
+   },
+   {
+    "key": "B",
+    "text": "Giảm đầu tư vào cơ sở hạ tầng"
+   },
+   {
+    "key": "C",
+    "text": "Hạn chế tiếp cận tín dụng sản xuất"
+   },
+   {
+    "key": "D",
+    "text": "Đầu tư vào giáo dục, công nghệ và tư liệu sản xuất"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Đầu tư vào giáo dục, công nghệ, tư liệu sản xuất để tăng năng suất.",
+  "uncertain": false
+ },
+ {
+  "id": "TN84",
+  "type": "mcq",
+  "question": "Theo Nguyên tắc Trái phiếu xanh của ICMA, trụ cột nào yêu cầu toàn bộ số tiền huy động phải được dùng cho các dự án xanh được xác định rõ ràng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Sử dụng vốn (Use of Proceeds)"
+   },
+   {
+    "key": "B",
+    "text": "Quy trình đánh giá và lựa chọn dự án"
+   },
+   {
+    "key": "C",
+    "text": "Quản lý nguồn vốn thu được"
+   },
+   {
+    "key": "D",
+    "text": "Báo cáo (Reporting)"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Trụ cột Sử dụng vốn (Use of Proceeds): toàn bộ tiền huy động dùng cho dự án xanh xác định rõ.",
+  "uncertain": false
+ },
+ {
+  "id": "TN85",
+  "type": "mcq",
+  "question": "Hình thức FDI trong đó nhà đầu tư nước ngoài xây dựng mới hoàn toàn cơ sở sản xuất tại nước tiếp nhận được gọi là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mua bán - sáp nhập (M&A)"
+   },
+   {
+    "key": "B",
+    "text": "Đầu tư gián tiếp (FPI)"
+   },
+   {
+    "key": "C",
+    "text": "Đầu tư mới (Greenfield)"
+   },
+   {
+    "key": "D",
+    "text": "Hợp đồng gia công thương mại"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Xây mới hoàn toàn cơ sở sản xuất là đầu tư mới (Greenfield).",
+  "uncertain": false
+ },
+ {
+  "id": "TN86",
+  "type": "mcq",
+  "question": "Quốc gia Y có GDP 400 tỷ USD, tổng nợ nước ngoài 140 tỷ USD. Tỷ lệ nợ nước ngoài/GDP và đánh giá theo ngưỡng 70% (khung DSA) là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "35% - nằm trong ngưỡng an toàn"
+   },
+   {
+    "key": "B",
+    "text": "35% - vượt ngưỡng an toàn"
+   },
+   {
+    "key": "C",
+    "text": "70% - vượt ngưỡng an toàn"
+   },
+   {
+    "key": "D",
+    "text": "285% - vượt ngưỡng an toàn"
+   }
+  ],
+  "answer": "A",
+  "explanation": "140/400 = 35% < 70% nên nằm trong ngưỡng an toàn.",
+  "uncertain": false
+ },
+ {
+  "id": "TN87",
+  "type": "mcq",
+  "question": "Ở Việt Nam, nguồn thu chiếm tỷ trọng lớn nhất trong tổng thu ngân sách nhà nước là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Thu viện trợ không hoàn lại"
+   },
+   {
+    "key": "B",
+    "text": "Thu từ bán tài sản nhà nước"
+   },
+   {
+    "key": "C",
+    "text": "Thu từ thuế"
+   },
+   {
+    "key": "D",
+    "text": "Thu phạt vi phạm hành chính"
+   }
+  ],
+  "answer": "C",
+  "explanation": "Thu từ thuế chiếm tỷ trọng lớn nhất trong thu ngân sách.",
+  "uncertain": false
+ },
+ {
+  "id": "TN88",
+  "type": "mcq",
+  "question": "Yêu cầu công bố thông tin tài chính đối với doanh nghiệp niêm yết nhằm mục đích gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Bảo đảm tất cả trái phiếu không có rủi ro"
+   },
+   {
+    "key": "B",
+    "text": "Ấn định lợi nhuận của doanh nghiệp"
+   },
+   {
+    "key": "C",
+    "text": "Loại bỏ mọi biến động giá cổ phiếu"
+   },
+   {
+    "key": "D",
+    "text": "Bảo vệ nhà đầu tư và giảm bất cân xứng thông tin"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Công bố thông tin bảo vệ nhà đầu tư và giảm bất cân xứng thông tin.",
+  "uncertain": false
+ },
+ {
+  "id": "TN89",
+  "type": "mcq",
+  "question": "Theo Nurkse (1953), “vòng luẩn quẩn nghèo đói” ở các nước đang phát triển được mô tả là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Lạm phát cao → lãi suất cao → đầu tư thấp → thất nghiệp tăng"
+   },
+   {
+    "key": "B",
+    "text": "Thu nhập thấp → tiết kiệm thấp → đầu tư thấp → năng suất thấp → thu nhập thấp"
+   },
+   {
+    "key": "C",
+    "text": "Nợ công cao → thuế cao → tiêu dùng thấp → tăng trưởng thấp"
+   },
+   {
+    "key": "D",
+    "text": "Xuất khẩu thấp → thâm hụt thương mại → tỷ giá tăng → lạm phát cao"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Thu nhập thấp - tiết kiệm thấp - đầu tư thấp - năng suất thấp - thu nhập thấp.",
+  "uncertain": false
+ },
+ {
+  "id": "TN90",
+  "type": "mcq",
+  "question": "Hoạt động nào là ví dụ điển hình của giảm nhẹ (mitigation) biến đổi khí hậu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Xây dựng đê chống nước biển dâng"
+   },
+   {
+    "key": "B",
+    "text": "Thay thế phát điện than bằng điện mặt trời"
+   },
+   {
+    "key": "C",
+    "text": "Xây dựng hệ thống cảnh báo bão"
+   },
+   {
+    "key": "D",
+    "text": "Chuyển nhà ở ra khỏi vùng ngập"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Thay điện than bằng điện mặt trời là giảm nhẹ (giảm phát thải). A, C, D là thích ứng.",
+  "uncertain": false
+ },
+ {
+  "id": "TN91",
+  "type": "mcq",
+  "question": "“Viện trợ ràng buộc” (Tied Aid) là khoản ODA:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Được chuyển thẳng vào ngân sách nhà nước của nước nhận"
+   },
+   {
+    "key": "B",
+    "text": "Dành cho cứu trợ nhân đạo khẩn cấp"
+   },
+   {
+    "key": "C",
+    "text": "Không yêu cầu nước nhận bố trí vốn đối ứng"
+   },
+   {
+    "key": "D",
+    "text": "Yêu cầu nước nhận sử dụng hàng hóa, dịch vụ của nước tài trợ"
+   }
+  ],
+  "answer": "D",
+  "explanation": "Viện trợ ràng buộc yêu cầu nước nhận dùng hàng hóa, dịch vụ của nước tài trợ.",
+  "uncertain": false
+ },
+ {
+  "id": "TN92",
+  "type": "mcq",
+  "question": "Hoạt động nào sau đây thuộc nhóm “thích ứng” (adaptation) với biến đổi khí hậu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đầu tư điện gió ngoài khơi"
+   },
+   {
+    "key": "B",
+    "text": "Xây dựng đê biển, hệ thống chống ngập cho đô thị ven biển"
+   },
+   {
+    "key": "C",
+    "text": "Chuyển nhà máy nhiệt điện than sang dùng khí"
+   },
+   {
+    "key": "D",
+    "text": "Áp dụng thuế carbon"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Đê biển, chống ngập đô thị là thích ứng. A, C, D là giảm nhẹ.",
+  "uncertain": false
+ },
+ {
+  "id": "TN93",
+  "type": "mcq",
+  "question": "Việc Central Group (Thái Lan) mua lại hệ thống Big C Việt Nam năm 2016 là ví dụ của:",
+  "options": [
+   {
+    "key": "A",
+    "text": "FDI theo hình thức đầu tư mới (Greenfield)"
+   },
+   {
+    "key": "B",
+    "text": "FDI theo hình thức mua bán - sáp nhập (M&A)"
+   },
+   {
+    "key": "C",
+    "text": "Hỗ trợ phát triển chính thức (ODA)"
+   },
+   {
+    "key": "D",
+    "text": "Đầu tư gián tiếp nước ngoài (FPI)"
+   }
+  ],
+  "answer": "B",
+  "explanation": "Mua lại hệ thống đang hoạt động là mua bán - sáp nhập (M&A).",
+  "uncertain": false
+ },
+ {
+  "id": "TN94",
+  "type": "mcq",
+  "question": "Biện pháp nào giúp tăng hiệu quả kinh tế của kiều hối?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giảm chi phí chuyển tiền chính thức và mở rộng cơ hội tiết kiệm, đầu tư"
+   },
+   {
+    "key": "B",
+    "text": "Tăng mọi loại phí chuyển tiền"
+   },
+   {
+    "key": "C",
+    "text": "Cấm hộ gia đình sử dụng kiều hối cho giáo dục"
+   },
+   {
+    "key": "D",
+    "text": "Bắt buộc chuyển qua kênh không chính thức"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Giảm chi phí chuyển tiền chính thức và mở rộng cơ hội tiết kiệm, đầu tư.",
+  "uncertain": false
+ },
+ {
+  "id": "TN95",
+  "type": "mcq",
+  "question": "Mô hình “Đàn sếu bay” (Flying Geese) do ai đề xuất và giải thích vấn đề gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Kaname Akamatsu - sự dịch chuyển công nghiệp từ nước đi trước sang nước đi sau"
+   },
+   {
+    "key": "B",
+    "text": "John Dunning - ba lợi thế sở hữu, địa điểm và nội bộ hóa"
+   },
+   {
+    "key": "C",
+    "text": "Ragnar Nurkse - vòng luẩn quẩn nghèo đói"
+   },
+   {
+    "key": "D",
+    "text": "Chenery & Strout - mô hình hai khoảng cách"
+   }
+  ],
+  "answer": "A",
+  "explanation": "Đàn sếu/đàn nhạn bay do Kaname Akamatsu đề xuất, giải thích sự dịch chuyển công nghiệp từ nước đi trước sang nước đi sau.",
+  "uncertain": false
+ },
+ {
+  "id": "TN96",
+  "type": "mcq",
+  "question": "FDI theo chiều dọc là hình thức:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Sao chép hoạt động sản xuất giống như ở quốc gia gốc"
+   },
+   {
+    "key": "B",
+    "text": "Đầu tư vào ngành không liên quan đến ngành của công ty mẹ"
+   },
+   {
+    "key": "C",
+    "text": "Mua cổ phiếu niêm yết với tỷ lệ dưới 10%"
+   },
+   {
+    "key": "D",
+    "text": "Quốc tế hóa các công đoạn khác nhau của chuỗi sản xuất (ví dụ Samsung lắp ráp điện thoại tại Việt Nam cho chuỗi toàn cầu)"
+   }
+  ],
+  "answer": "D",
+  "explanation": "FDI chiều dọc: quốc tế hóa các công đoạn khác nhau của chuỗi sản xuất.",
+  "uncertain": false
+ },
+ {
+  "id": "DS01",
+  "type": "tf",
+  "question": "Kiểm soát vốn có thể giúp các nước đang phát triển hạn chế rủi ro từ dòng vốn ngắn hạn đầu cơ, nhưng cũng có thể gây méo mó thị trường.",
+  "answer": "Đúng",
+  "explanation": "Kiểm soát vốn hạn chế rủi ro vốn ngắn hạn đầu cơ đảo chiều, nhưng làm méo mó thị trường. Câu có hai vế cân bằng (có lợi + có cái giá) nên Đúng. Gợi ý trả lời: nhắc lại cả hai vế.",
+  "uncertain": false
+ },
+ {
+  "id": "DS02",
+  "type": "tf",
+  "question": "Trái phiếu doanh nghiệp kỳ hạn 5 năm thuộc thị trường tiền tệ.",
+  "answer": "Sai",
+  "explanation": "Trái phiếu doanh nghiệp 5 năm thuộc thị trường vốn, không phải thị trường tiền tệ (công cụ ngắn hạn, dưới 1 năm).",
+  "uncertain": false
+ },
+ {
+  "id": "DS03",
+  "type": "tf",
+  "question": "FDI luôn tự động tạo ra hiệu ứng lan tỏa công nghệ cho doanh nghiệp trong nước, bất kể năng lực hấp thụ của nước tiếp nhận.",
+  "answer": "Sai",
+  "explanation": "\"Luôn tự động\" là sai: lan tỏa công nghệ phụ thuộc năng lực hấp thụ của nước nhận (kỹ năng lao động, R&D, liên kết nhà cung ứng).",
+  "uncertain": false
+ },
+ {
+  "id": "DS04",
+  "type": "tf",
+  "question": "Thuế thu nhập cá nhân lũy tiến có thể hỗ trợ phân phối lại thu nhập.",
+  "answer": "Đúng",
+  "explanation": "Biểu thuế lũy tiến: thu nhập cao nộp tỷ lệ cao hơn, nên hỗ trợ tái phân phối thu nhập.",
+  "uncertain": false
+ },
+ {
+  "id": "DS05",
+  "type": "tf",
+  "question": "Kiều hối chỉ mang lại lợi ích, không đặt ra thách thức nào cho quốc gia nhận.",
+  "answer": "Sai",
+  "explanation": "Từ \"chỉ\" là sai: kiều hối có thách thức như phụ thuộc kinh tế nước ngoài, nguy cơ lạm phát và tiêu dùng phi sản xuất, ảnh hưởng sức cạnh tranh, áp lực giá bất động sản.",
+  "uncertain": false
+ },
+ {
+  "id": "DS06",
+  "type": "tf",
+  "question": "Lãi suất tiền gửi danh nghĩa thấp hơn lạm phát có thể làm lãi suất thực âm.",
+  "answer": "Đúng",
+  "explanation": "Lãi suất thực xấp xỉ i - lạm phát; i < lạm phát thì lãi thực âm.",
+  "uncertain": false
+ },
+ {
+  "id": "DS07",
+  "type": "tf",
+  "question": "ODA là nguồn vốn “cho không” hoàn toàn, không kèm theo điều kiện ràng buộc nào.",
+  "answer": "Sai",
+  "explanation": "ODA không \"cho không hoàn toàn\": phần lớn là vốn vay ưu đãi phải trả nợ, và có thể kèm điều kiện ràng buộc (mua hàng hóa, thuê nhà thầu nước tài trợ; cải cách thể chế).",
+  "uncertain": false
+ },
+ {
+  "id": "DS08",
+  "type": "tf",
+  "question": "FDI theo chiều dọc tổ chức các công đoạn sản xuất ở nhiều quốc gia khác nhau.",
+  "answer": "Đúng",
+  "explanation": "FDI chiều dọc chia các công đoạn sản xuất ở nhiều nước khác nhau.",
+  "uncertain": false
+ },
+ {
+  "id": "DS09",
+  "type": "tf",
+  "question": "Mức tiết kiệm nội địa cao luôn bảo đảm đầu tư tư nhân đạt hiệu quả cao.",
+  "answer": "Sai",
+  "explanation": "\"Luôn bảo đảm\" là sai: tiết kiệm cao chưa chắc thành đầu tư hiệu quả, còn tùy hiệu quả phân bổ vốn và chất lượng thể chế.",
+  "uncertain": false
+ },
+ {
+  "id": "DS10",
+  "type": "tf",
+  "question": "Xây dựng hệ thống chống ngập đô thị là một hoạt động thích ứng với biến đổi khí hậu.",
+  "answer": "Đúng",
+  "explanation": "Chống ngập đô thị là thích ứng với biến đổi khí hậu.",
+  "uncertain": false
+ },
+ {
+  "id": "DS11",
+  "type": "tf",
+  "question": "Trần lãi suất tiền gửi được xem như một khoản “thuế ngầm” đánh vào người gửi tiết kiệm.",
+  "answer": "Đúng",
+  "explanation": "Trần lãi suất tiền gửi khiến lãi thực thấp hoặc âm, người gửi mất giá trị tiền gửi, như bị đánh thuế ngầm.",
+  "uncertain": false
+ },
+ {
+  "id": "DS12",
+  "type": "tf",
+  "question": "FDI và FPI đều mặc nhiên trao cho nhà đầu tư quyền kiểm soát doanh nghiệp.",
+  "answer": "Sai",
+  "explanation": "FPI không nhằm kiểm soát; FDI cũng chỉ gắn với quyền kiểm soát/quản lý khi đạt ngưỡng (từ 10% quyền biểu quyết) chứ không \"mặc nhiên\" cả hai.",
+  "uncertain": false
+ },
+ {
+  "id": "DS13",
+  "type": "tf",
+  "question": "Fintech và thanh toán điện tử có thể góp phần mở rộng bao trùm tài chính cho người dân vùng sâu, vùng xa.",
+  "answer": "Đúng",
+  "explanation": "Fintech và thanh toán điện tử giảm chi phí, mở rộng tiếp cận tài chính cho vùng sâu, vùng xa.",
+  "uncertain": false
+ },
+ {
+  "id": "DS14",
+  "type": "tf",
+  "question": "Dự án ODA có tỷ lệ giải ngân 100% chắc chắn đạt hiệu quả kinh tế - xã hội tối ưu.",
+  "answer": "Sai",
+  "explanation": "Giải ngân 100% chỉ là tiến độ, không bảo đảm hiệu quả kinh tế - xã hội (còn tùy chất lượng dự án, đội vốn, thất thoát).",
+  "uncertain": false
+ },
+ {
+  "id": "DS15",
+  "type": "tf",
+  "question": "Thuế giá trị gia tăng (VAT) mang tính lũy thoái nên tác động tương đối nặng hơn lên hộ gia đình thu nhập thấp.",
+  "answer": "Đúng",
+  "explanation": "VAT lũy thoái: hộ thu nhập thấp chi phần lớn thu nhập cho tiêu dùng nên chịu tỷ lệ thuế/thu nhập cao hơn.",
+  "uncertain": false
+ },
+ {
+  "id": "DS16",
+  "type": "tf",
+  "question": "Tài chính phi chính thức chỉ gây tác động tiêu cực nên cần loại bỏ hoàn toàn ở các nước đang phát triển.",
+  "answer": "Sai",
+  "explanation": "Phi chính thức vừa có tác hại (lãi cao, vỡ hụi), vừa có vai trò bổ trợ, đệm an sinh; cần quản lý, hướng dẫn, không loại bỏ hoàn toàn.",
+  "uncertain": false
+ },
+ {
+  "id": "DS17",
+  "type": "tf",
+  "question": "Nội tệ mất giá có thể làm tăng gánh nặng trả nợ ngoại tệ tính bằng nội tệ.",
+  "answer": "Đúng",
+  "explanation": "Nội tệ mất giá thì nợ ngoại tệ quy ra nội tệ tăng.",
+  "uncertain": false
+ },
+ {
+  "id": "DS18",
+  "type": "tf",
+  "question": "Chỉ định tín dụng luôn bảo đảm vốn được phân bổ cho các dự án có suất sinh lời xã hội cao nhất.",
+  "answer": "Sai",
+  "explanation": "\"Luôn bảo đảm\" là sai: chỉ định tín dụng có thể phân bổ vốn không theo hiệu quả, dẫn tới nợ xấu, cơ chế xin - cho.",
+  "uncertain": false
+ },
+ {
+  "id": "DS19",
+  "type": "tf",
+  "question": "“Rửa xanh” (greenwashing) là việc dán nhãn “xanh” cho dự án hoặc trái phiếu nhưng thực chất không mang lại lợi ích môi trường tương xứng.",
+  "answer": "Đúng",
+  "explanation": "Rửa xanh (greenwashing) là gắn mác xanh nhưng không có lợi ích môi trường thực chất.",
+  "uncertain": false
+ },
+ {
+  "id": "DS20",
+  "type": "tf",
+  "question": "Kiều hối là khoản vay nước ngoài mà Chính phủ nước nhận phải hoàn trả.",
+  "answer": "Sai",
+  "explanation": "Kiều hối là tiền người lao động/người thân gửi về, không phải khoản vay, không phải hoàn trả.",
+  "uncertain": false
+ },
+ {
+  "id": "DS21",
+  "type": "tf",
+  "question": "Hệ thống tài chính phát triển có thể góp phần phá vỡ vòng luẩn quẩn nghèo đói thông qua huy động vốn và đầu tư nâng cao năng suất.",
+  "answer": "Đúng",
+  "explanation": "Hệ thống tài chính phát triển huy động vốn, đầu tư nâng cao năng suất, góp phần phá vòng luẩn quẩn nghèo đói.",
+  "uncertain": false
+ },
+ {
+  "id": "DS22",
+  "type": "tf",
+  "question": "Theo IMF/OECD, nhà đầu tư nước ngoài sở hữu 5% cổ phần có quyền biểu quyết của một công ty niêm yết tại Việt Nam được coi là nhà đầu tư trực tiếp nước ngoài.",
+  "answer": "Sai",
+  "explanation": "5% thấp hơn ngưỡng 10% quyền biểu quyết nên chưa được coi là FDI (là FPI).",
+  "uncertain": false
+ },
+ {
+  "id": "DS23",
+  "type": "tf",
+  "question": "Tự do hóa tài chính khi năng lực giám sát còn yếu có thể làm tăng nguy cơ khủng hoảng tài chính.",
+  "answer": "Đúng",
+  "explanation": "Tự do hóa khi giám sát yếu làm tăng nguy cơ khủng hoảng (ví dụ Mexico 1994, Đông Á 1997 trong Doc).",
+  "uncertain": false
+ },
+ {
+  "id": "DS24",
+  "type": "tf",
+  "question": "Họ, hụi, biêu, phường không tồn tại rủi ro vì dựa trên quan hệ cộng đồng.",
+  "answer": "Sai",
+  "explanation": "Họ, hụi có rủi ro vỡ hụi, lừa đảo, thiếu bảo vệ pháp lý.",
+  "uncertain": false
+ },
+ {
+  "id": "DS25",
+  "type": "tf",
+  "question": "Từ năm 1970, Liên Hợp Quốc đặt mục tiêu các nước phát triển dành tối thiểu 0,7% GNI cho ODA.",
+  "answer": "Đúng",
+  "explanation": "Mục tiêu ODA tối thiểu 0,7% GNI của nước phát triển do Liên Hợp Quốc đặt từ 1970.",
+  "uncertain": false
+ },
+ {
+  "id": "DS26",
+  "type": "tf",
+  "question": "Chỉ cần tăng quy mô tín dụng là chắc chắn nâng cao chất lượng tăng trưởng.",
+  "answer": "Sai",
+  "explanation": "\"Chắc chắn\" là sai: quy mô tín dụng tăng chưa chắc nâng chất lượng tăng trưởng nếu vốn phân bổ kém hiệu quả (nợ xấu, bong bóng).",
+  "uncertain": false
+ },
+ {
+  "id": "DS27",
+  "type": "tf",
+  "question": "Công bố thông tin và giám sát tài chính giúp giảm bất cân xứng thông tin.",
+  "answer": "Đúng",
+  "explanation": "Công bố thông tin và giám sát giảm bất cân xứng thông tin.",
+  "uncertain": false
+ },
+ {
+  "id": "DS28",
+  "type": "tf",
+  "question": "Thị trường vốn là nơi giao dịch các công cụ tài chính ngắn hạn dưới 1 năm như tín phiếu kho bạc.",
+  "answer": "Sai",
+  "explanation": "Tín phiếu kho bạc kỳ hạn dưới 1 năm thuộc thị trường tiền tệ, không phải thị trường vốn (từ 1 năm trở lên).",
+  "uncertain": false
+ },
+ {
+  "id": "DS29",
+  "type": "tf",
+  "question": "Theo quy định Việt Nam, ngưỡng thành tố ưu đãi của khoản vay ODA có ràng buộc mua sắm và không ràng buộc lần lượt là 35% và 25%.",
+  "answer": "Đúng",
+  "explanation": "Theo quy định Việt Nam: ODA có ràng buộc 35%, không ràng buộc 25% (khớp TN10, TN68).",
+  "uncertain": false
+ },
+ {
+  "id": "DS30",
+  "type": "tf",
+  "question": "Nợ nước ngoài luôn tác động tiêu cực đến tăng trưởng nên các nước đang phát triển không nên vay nợ nước ngoài.",
+  "answer": "Sai",
+  "explanation": "\"Luôn tiêu cực\" là sai: nợ nước ngoài bổ sung vốn đầu tư; rủi ro chỉ lớn khi vay quá mức hoặc không kiểm soát (nợ, tỷ giá).",
+  "uncertain": false
+ },
+ {
+  "id": "DS31",
+  "type": "tf",
+  "question": "Chỉ cần gọi một trái phiếu là trái phiếu xanh thì không cần theo dõi việc sử dụng vốn.",
+  "answer": "Sai",
+  "explanation": "Trái phiếu xanh phải theo dõi sử dụng vốn và báo cáo; chỉ gọi tên là xanh sẽ thành rửa xanh.",
+  "uncertain": false
+ },
+ {
+  "id": "DS32",
+  "type": "tf",
+  "question": "Kiều hối là dòng vốn chịu nhiều ràng buộc chính trị và điều kiện đi kèm hơn so với ODA.",
+  "answer": "Sai",
+  "explanation": "Ngược lại: kiều hối ít ràng buộc chính trị hơn ODA (ODA có thể ràng buộc, kiều hối không phát sinh nghĩa vụ nợ).",
+  "uncertain": false
+ }
+]
